@@ -11,7 +11,7 @@
 
 <p align="center">
   <b>🎯 Looking for a 6-month Data Science / Machine Learning internship starting April 2027</b><br>
-  <sub>Currently based in France — open to opportunities in <b>Switzerland</b> 🇨🇭</sub> or in <b>Paris</b> FR</sub>
+  <sub>Currently based in France — open to opportunities in <b>Switzerland</b> 🇨🇭 or in <b>Paris</b> FR </sub>
 </p>
 
 ---
